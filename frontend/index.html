@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-icon">✚</span><span>CarePoint</span></div>
+      <p class="nav-label">MAIN MENU</p>
+      <button class="nav-link active" data-page="dashboard">▦ <span>Dashboard</span></button>
+      <button class="nav-link" data-page="patients">♙ <span>Patients</span></button>
+      <button class="nav-link" data-page="doctors">⚕ <span>Doctors</span></button>
+      <button class="nav-link" data-page="departments">▤ <span>Departments</span></button>
+      <button class="nav-link" data-page="appointments">▣ <span>Appointments</span></button>
+      <button class="nav-link" data-page="bills">₹ <span>Billing</span></button>
+      <div class="sidebar-bottom">Hospital Management System<br><small>MCA DBMS Mini Project</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">HOSPITAL ADMINISTRATION</p>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="admin-chip"><span class="avatar">A</span><span>Administrator</span></div>
+      </header>
+
+      <div id="message" class="message hidden"></div>
+      <section id="pageContent"></section>
+      <footer>CarePoint Hospital Management System · DBMS Mini Project</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
